@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="controlador.ReservaControllerTest" time="0.457" tests="7" errors="0" skipped="0" failures="2">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\DELL\OneDrive - Universidad de Guayaquil\Documentos\NetBeansProjects\SistemaReservas_Maven\SistemaReservas\target\test-classes;C:\Users\DELL\OneDrive - Universidad de Guayaquil\Documentos\NetBeansProjects\SistemaReservas_Maven\SistemaReservas\target\classes;C:\Users\DELL\.m2\repository\org\apache\commons\commons-lang3\3.12.0\commons-lang3-3.12.0.jar;C:\Users\DELL\.m2\repository\log4j\log4j\1.2.17\log4j-1.2.17.jar;C:\Users\DELL\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\DELL\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\DELL\.m2\repository\ch\qos\logback\log4j-bridge\0.9.7\log4j-bridge-0.9.7.jar;C:\Users\DELL\.m2\repository\ch\qos\logback\logback-classic\0.9.7\logback-classic-0.9.7.jar;C:\Users\DELL\.m2\repository\ch\qos\logback\logback-core\0.9.7\logback-core-0.9.7.jar;C:\Users\DELL\.m2\repository\org\slf4j\slf4j-api\1.4.0\slf4j-api-1.4.0.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="America/Guayaquil"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="user.country" value="MX"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
+    <property name="sun.java.command" value="C:\Users\DELL\AppData\Local\Temp\surefire10448330463409443430\surefirebooter-20260201192923264_3.jar C:\Users\DELL\AppData\Local\Temp\surefire10448330463409443430 2026-02-01T19-29-22_882-jvmRun1 surefire-20260201192923264_1tmp surefire_0-20260201192923264_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\DELL\OneDrive - Universidad de Guayaquil\Documentos\NetBeansProjects\SistemaReservas_Maven\SistemaReservas\target\test-classes;C:\Users\DELL\OneDrive - Universidad de Guayaquil\Documentos\NetBeansProjects\SistemaReservas_Maven\SistemaReservas\target\classes;C:\Users\DELL\.m2\repository\org\apache\commons\commons-lang3\3.12.0\commons-lang3-3.12.0.jar;C:\Users\DELL\.m2\repository\log4j\log4j\1.2.17\log4j-1.2.17.jar;C:\Users\DELL\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\DELL\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\DELL\.m2\repository\ch\qos\logback\log4j-bridge\0.9.7\log4j-bridge-0.9.7.jar;C:\Users\DELL\.m2\repository\ch\qos\logback\logback-classic\0.9.7\logback-classic-0.9.7.jar;C:\Users\DELL\.m2\repository\ch\qos\logback\logback-core\0.9.7\logback-core-0.9.7.jar;C:\Users\DELL\.m2\repository\org\slf4j\slf4j-api\1.4.0\slf4j-api-1.4.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\DELL"/>
+    <property name="user.language" value="es"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-10-15"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\DELL\OneDrive - Universidad de Guayaquil\Documentos\NetBeansProjects\SistemaReservas_Maven\SistemaReservas"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\DELL\AppData\Local\Temp\surefire10448330463409443430\surefirebooter-20260201192923264_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.5+9-LTS-239"/>
+    <property name="user.name" value="DELL"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="maven.ext.class.path" value="C:\Program Files\NetBeans-24\netbeans\java\maven-nblib\netbeans-eventspy.jar"/>
+    <property name="localRepository" value="C:\Users\DELL\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\DELL\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.5"/>
+    <property name="user.dir" value="C:\Users\DELL\OneDrive - Universidad de Guayaquil\Documentos\NetBeansProjects\SistemaReservas_Maven\SistemaReservas"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\dotnet\;C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Git\cmd;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\cursor\resources\app\bin;C:\Users\DELL\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\DELL\AppData\Local\Programs\Python\Python312\;C:\flutter\bin;C:\Users\DELL\AppData\Local\Microsoft\WindowsApps;C:\Users\DELL\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\DELL\AppData\Roaming\npm;C:\Program Files\JetBrains\PyCharm Community Edition 2024.3\bin;;C:\Users\DELL\.dotnet\tools;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.5+9-LTS-239"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testConfirmarReserva" classname="controlador.ReservaControllerTest" time="0.26">
+    <system-out><![CDATA[2026-02-01 19:29:24 INFO  ReservaController:43 - Controlador inicializado
+2026-02-01 19:29:24 INFO  ReservaController:254 - Todas las reservas han sido eliminadas
+confirmarReserva
+2026-02-01 19:29:24 INFO  ReservaController:254 - Todas las reservas han sido eliminadas
+]]></system-out>
+  </testcase>
+  <testcase name="testCancelarReserva" classname="controlador.ReservaControllerTest" time="0.022">
+    <system-out><![CDATA[2026-02-01 19:29:24 INFO  ReservaController:254 - Todas las reservas han sido eliminadas
+cancelarReserva
+2026-02-01 19:29:24 INFO  ReservaController:83 - Reserva creada ID: 1 - Cliente: Ana García
+2026-02-01 19:29:24 INFO  Reserva:103 - Reservado para: Ana García
+2026-02-01 19:29:24 INFO  ReservaController:174 - Reserva confirmada ID: 1 - Cliente: Ana García
+2026-02-01 19:29:24 WARN  Reserva:112 - Reserva cancelada por: Ana García
+2026-02-01 19:29:24 WARN  ReservaController:198 - Reserva cancelada ID: 1 - Cliente: Ana García
+2026-02-01 19:29:24 INFO  ReservaController:254 - Todas las reservas han sido eliminadas
+]]></system-out>
+  </testcase>
+  <testcase name="testCrearReserva" classname="controlador.ReservaControllerTest" time="0.014">
+    <system-out><![CDATA[2026-02-01 19:29:24 INFO  ReservaController:254 - Todas las reservas han sido eliminadas
+crearReserva - Caso válido
+2026-02-01 19:29:24 INFO  ReservaController:83 - Reserva creada ID: 2 - Cliente: Bryan D
+2026-02-01 19:29:24 INFO  ReservaController:254 - Todas las reservas han sido eliminadas
+]]></system-out>
+  </testcase>
+  <testcase name="testCalcularIngresosTotales" classname="controlador.ReservaControllerTest" time="0.025">
+    <failure message="expected:&lt;200.0&gt; but was:&lt;0.0&gt;" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: expected:<200.0> but was:<0.0>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:555)
+	at org.junit.Assert.assertEquals(Assert.java:685)
+	at controlador.ReservaControllerTest.testCalcularIngresosTotales(ReservaControllerTest.java:142)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+    <system-out><![CDATA[2026-02-01 19:29:24 INFO  ReservaController:254 - Todas las reservas han sido eliminadas
+2026-02-01 19:29:24 INFO  ReservaController:83 - Reserva creada ID: 3 - Cliente: Cliente1
+2026-02-01 19:29:24 INFO  ReservaController:83 - Reserva creada ID: 4 - Cliente: Cliente2
+2026-02-01 19:29:24 INFO  ReservaController:254 - Todas las reservas han sido eliminadas
+]]></system-out>
+  </testcase>
+  <testcase name="testCrearReservaErronea" classname="controlador.ReservaControllerTest" time="0.004">
+    <system-out><![CDATA[2026-02-01 19:29:24 INFO  ReservaController:254 - Todas las reservas han sido eliminadas
+crearReserva - Caso no valido
+2026-02-01 19:29:24 ERROR ReservaController:89 - Error creando reserva: El nombre del cliente no puede contener solo números
+2026-02-01 19:29:24 INFO  ReservaController:254 - Todas las reservas han sido eliminadas
+]]></system-out>
+  </testcase>
+  <testcase name="testCrearReservaErrorHabitacion" classname="controlador.ReservaControllerTest" time="0.005">
+    <system-out><![CDATA[2026-02-01 19:29:24 INFO  ReservaController:254 - Todas las reservas han sido eliminadas
+crearReserva - Caso habitación 0
+2026-02-01 19:29:24 ERROR ReservaController:89 - Error creando reserva: El número de habitación debe ser mayor a 0
+2026-02-01 19:29:24 INFO  ReservaController:254 - Todas las reservas han sido eliminadas
+]]></system-out>
+  </testcase>
+  <testcase name="testBuscarReservaPorId" classname="controlador.ReservaControllerTest" time="0.011">
+    <failure message="No debería ser null" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: No debería ser null
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at controlador.ReservaControllerTest.testBuscarReservaPorId(ReservaControllerTest.java:96)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+    <system-out><![CDATA[2026-02-01 19:29:24 INFO  ReservaController:254 - Todas las reservas han sido eliminadas
+buscarReservaPorId- Caso valido
+2026-02-01 19:29:24 INFO  ReservaController:83 - Reserva creada ID: 5 - Cliente: Luis Martin
+2026-02-01 19:29:24 INFO  ReservaController:254 - Todas las reservas han sido eliminadas
+]]></system-out>
+  </testcase>
+</testsuite>
